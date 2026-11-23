@@ -27,10 +27,9 @@ function pickIssues(issues, from, to) {
 
 function issueBlock(it, docsDir, siteUrl) {
   const R = loadWindowJs(path.join(docsDir, it.path, "content.js")).REPORT || {};
-  const lines = ["■ " + (KIND[it.type] || it.type) + " · " + it.title];
+  const lines = ["■ " + (KIND[it.type] || it.type) + " · " + it.title, siteUrl + it.path];
   const brief = (R.cover && R.cover.brief) || [];
   brief.slice(0, 3).forEach(([k, v]) => lines.push("· " + k + ": " + v));
-  lines.push(siteUrl + it.path);
   return lines.join("\n");
 }
 
