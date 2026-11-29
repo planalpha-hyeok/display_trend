@@ -1,6 +1,7 @@
 /* 발행된 호 목록. 새 호를 올릴 때 맨 앞에 한 줄 추가한다.
    date: 실제 발행일(한국시간, YYYY-MM-DD). 플로우 알림(tools/flow_notify.js)이 이 값으로 대상을 고른다. */
 window.ISSUES = [
+  { type: "weekly", id: "2026-11-30", title: "11/23 – 11/29 주간", path: "weekly/2026-11-30/", date: "2026-11-30" },
   { type: "weekly", id: "2026-11-23", title: "11/16 – 11/22 주간", path: "weekly/2026-11-23/", date: "2026-11-23" },
   { type: "weekly", id: "2026-11-16", title: "11/09 – 11/15 주간", path: "weekly/2026-11-16/", date: "2026-11-16" },
   { type: "weekly", id: "2026-11-09", title: "11/02 – 11/08 주간", path: "weekly/2026-11-09/", date: "2026-11-09" },
